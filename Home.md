@@ -8,6 +8,7 @@ Answers:
 ---For question three the code from question 1 and 2 were applied to the fetch 20newgroup dataset. This did not improve the accuracy of the model when it was compared to the previous results from last ICP. 
 
 a. Description about the ICP
+
 --- This ICP was for sentiment analysis on the IMBD dataset.
 objective 
 --- There were three objectives outlined for this ICP. For the first question use source code provided and find three mistakes that prevent it from running. After the mistakes have been corrected the history variable was used plot the accuracy for train and test. For the second question and embedding layer was added to the model to see if it would improve the accuracy. For the third question 20_newgroup data set would be used to apply the code from this ICP. 
