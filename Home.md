@@ -29,7 +29,16 @@ objective
 ![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/7.JPG)
 ![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/8.JPG)
 7. 
+
 d. Video link 
+
+---- https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=58e92a56-162b-4b0f-8be0-ad0501763ee9
 e. Conclusion 
-i. What you have learned from the ICP
-ii.What the challenges you have faced
+
+---i. What you have learned from the ICP
+
+From this ICP I learned how to catch errors in my code and make the changes accordingly. Also, comparing a model with Embedding layer and the other without one to see which would give better results.   
+
+---ii. What the challenges you have faced
+
+Found this icp bit difficult because I was mostly confused about question 1. I was only able to find one error and have my code running. Also, trying to figure out how the Embedding layer worked was difficult and confusing. That could also explain the poor results for my accuracy. A bit of more clarification would of helped with the ICP.  
