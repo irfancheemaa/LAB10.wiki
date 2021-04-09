@@ -13,6 +13,14 @@ c. Design/ implementation(include screenshots with explanations)
 3. The two images shown below displays the graph for train and test.
 ![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/3.JPG)
 ![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/4.JPG)
+4. The next few images are for question 2. Where an embedding layer was added and the data preprocessed before passing it into the model. Tokenizer was used to find the sentences, with max number of 2000. The max len and vocab size were also determined and sentence tokenized and padded before passing it into the model. The model was trained using the feature and targets. After adding the Embedding layer a Flatten() layer was also added. Finally the model was compiled. 
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/5.JPG)
+5. The image shows the model summary and the 5 epochs that were run.
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/6.JPG)
+6. The plotted data for train and test accuracy. 
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/7.JPG)
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/8.JPG)
+7. 
 d. Video link 
 e. Conclusion 
 i. What you have learned from the ICP
