@@ -1,4 +1,11 @@
 Welcome to the LAB10 wiki!
+Answers:
+
+---For question one I was only able to to find one mistake, and after I fixed that the code runs fine. I had to add the input_dim of 2000. I did go ahead change the last dense to 3 just to see if it would run and it did. The activation stayed the same. So based on my testing there was only one mistake in the code because I was able to run it after adding th input dim.
+
+---For question two after adding the embedding layer it did not improve the accuracy of the model, rather made it worse. Not sure if it was due to how I had implemented it. But after various trial and error could not get it to improve. 
+
+---For question three the code from question 1 and 2 were applied to the fetch 20newgroup dataset. This did not improve the accuracy of the model when it was compared to the previous results from last ICP. 
 
 a. Description about the ICP
 --- This ICP was for sentiment analysis on the IMBD dataset.
