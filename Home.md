@@ -28,7 +28,13 @@ objective
 6. The plotted data for train and test accuracy. 
 ![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/7.JPG)
 ![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/8.JPG)
-7. 
+7. The images are for question 3. The only thing new added was the dataset used. The overall code stayed the same. 
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/8.JPG)
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/9.JPG)
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/10.JPG)
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/11.JPG)
+![](https://github.com/irfancheemaa/LAB10/blob/main/screenshots/12.JPG)
+
 
 d. Video link 
 
